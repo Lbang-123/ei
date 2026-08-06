@@ -1,0 +1,6 @@
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_2k_plus_dvids_active_v4
+train: C:/Users/Lenovo/Desktop/drowning-detection/data/drowning_2k_plus_dvids_active_v4_train_x4.txt
+val: images/val
+test: images/test
+nc: 3
+names: [active_drowning, passive_drowning, swimming]

@@ -1,0 +1,6 @@
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_2k_plus_figshare_underwater_v5
+train: images/train
+val: images/external_val
+test: images/external_val
+nc: 3
+names: [active_drowning, passive_drowning, swimming]

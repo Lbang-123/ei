@@ -1,0 +1,6 @@
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_10k_multisource_v6
+train: C:/Users/Lenovo/Desktop/drowning-detection/reports/drowning_v6_replay_x3/train_materialized_x2.txt
+val: images/val
+test: images/test
+nc: 3
+names: [active_drowning, passive_drowning, swimming]

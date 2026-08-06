@@ -1,0 +1,22 @@
+# Drowning Detection Dataset Configuration
+# Infant Swimming Pool Drowning Early Warning System
+
+# Dataset root path (relative to this yaml file's parent's parent)
+path: ./datasets/drowning
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 3
+
+# Class names
+names:
+  0: active_drowning           # 主动溺水（挣扎/扑腾）
+  1: passive_drowning          # 被动溺水（静止/漂浮）
+  2: swimming                  # 正常游泳
+
+# Download info (for reference)
+# Kaggle Infant Swimming: https://www.kaggle.com/datasets/meizhiqiang/dataset-of-infants-swimming
+# Roboflow Drowning Detection: https://universe.roboflow.com/yolo-dataset-tu46h/drowning-and-slip-detection-4rizk
+# CSDN Pool Drowning (3523 images): https://blog.csdn.net/FL1623863129/article/details/156486909

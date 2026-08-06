@@ -1,0 +1,7 @@
+# INVALIDATED: the referenced x16 view was affected by the documented JPEG hardlink incident.
+# Do not train from this YAML. See reports/data_expansion_v8_review/open_water_public_candidates_round3_hardlink_incident/summary.json.
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_10k_multisource_v7
+train: C:/Users/Lenovo/Desktop/drowning-detection/reports/drowning_v8_minimal_additive_x16_round3/train_materialized_v7_plus_reviewed_passive.txt
+val: images/val
+nc: 3
+names: [active_drowning, passive_drowning, swimming]

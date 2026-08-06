@@ -1,0 +1,6 @@
+path: datasets/drowning_locked_confirmatory_target_v1
+train: images/test
+val: images/test
+test: images/test
+nc: 3
+names: [active_drowning, passive_drowning, swimming]

@@ -1,0 +1,11 @@
+# Canonical data plus a source-capped CC BY 4.0 external training expansion
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_plus_mibugi_v3_session_strict
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: active_drowning
+  1: passive_drowning
+  2: swimming

@@ -1,0 +1,11 @@
+# Leakage-aware drowning detection dataset
+path: ./datasets/drowning_clean
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: active_drowning
+  1: passive_drowning
+  2: swimming

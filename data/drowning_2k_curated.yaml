@@ -1,0 +1,11 @@
+# Audited 2,000-image drowning dataset; external training images are CC BY 4.0
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_2k_curated
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: active_drowning
+  1: passive_drowning
+  2: swimming

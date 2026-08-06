@@ -1,0 +1,5 @@
+path: C:/Users/Lenovo/Desktop/drowning-detection/datasets/drowning_10k_multisource_v7
+train: C:/Users/Lenovo/Desktop/drowning-detection/reports/drowning_v8_conservative_ab_views/A/train_materialized_v8_a.txt
+val: images/val
+nc: 3
+names: [active_drowning, passive_drowning, swimming]
